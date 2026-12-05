@@ -1,0 +1,23 @@
+# Environment and private credentials
+.env
+.env.*
+!.env.example
+config.local.php
+db.php
+
+# Local database exports
+*.sql
+*.sql.zip
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local development
+.vscode/
