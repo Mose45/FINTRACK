@@ -1,0 +1,1692 @@
+/* =================================
+   FINTRACK - MAIN DESIGN SYSTEM
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #3157D5;
+    --primary-dark: #2444B5;
+    --background: #F5F7FC;
+    --white: #FFFFFF;
+    --dark: #172033;
+    --muted: #7C879B;
+    --border: #E8ECF4;
+    --danger: #E34D59;
+    --success: #159B72;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--dark);
+}
+
+/* =================================
+   AUTHENTICATION PAGES
+================================= */
+
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 18px;
+    background:
+        radial-gradient(circle at 10% 10%, #E0E8FF, transparent 35%),
+        radial-gradient(circle at 90% 90%, #E7EFFF, transparent 35%),
+        #F5F7FC;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brand-icon {
+    width: 55px;
+    height: 55px;
+    background: var(--primary);
+    color: white;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0 auto 12px;
+    box-shadow: 0 8px 20px rgba(49, 87, 213, .25);
+}
+
+.auth-brand h1 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.auth-brand p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+.auth-card {
+    background: var(--white);
+    padding: 38px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(30, 50, 90, .07);
+}
+
+.auth-card h2 {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -.7px;
+}
+
+.auth-subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 10px 0 28px;
+    line-height: 1.6;
+}
+
+.auth-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 19px 0 9px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: #FAFBFE;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    transition: .2s;
+}
+
+.auth-card input:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(49, 87, 213, .10);
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: .2s;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 7px 18px rgba(49, 87, 213, .2);
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.auth-footer a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+.auth-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 25px;
+}
+
+.error-message {
+    background: #FFF0F0;
+    color: var(--danger);
+    border: 1px solid #FFDADA;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* =================================
+   GENERAL ELEMENTS
+================================= */
+
+a {
+    transition: .2s ease;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 27px 22px;
+    }
+
+    .auth-card h2 {
+        font-size: 23px;
+    }
+}
+/* =====================================
+   FINTRACK PROFESSIONAL DASHBOARD
+===================================== */
+
+.dashboard-body {
+    background: #F4F6FB;
+    min-height: 100vh;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 255px;
+    background: #172440;
+    color: white;
+    padding: 30px 19px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 10px;
+    margin-bottom: 55px;
+}
+
+.sidebar-brand .brand-icon {
+    margin: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #4268E8;
+}
+
+.sidebar-brand h2 {
+    font-size: 21px;
+    letter-spacing: -.7px;
+}
+
+.nav-label,
+.sidebar-bottom p {
+    color: #8491AA;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0 10px 17px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 15px;
+    color: #AAB6CC;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: .2s;
+}
+
+.nav-link span {
+    font-size: 19px;
+    width: 22px;
+    text-align: center;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+    background: #30476F;
+}
+
+.nav-link.active {
+    box-shadow: inset 3px 0 #6386FF;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.logout-link:hover {
+    background: #442F3B;
+    color: #FFB3B3;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 45px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #E5E9F1;
+}
+
+.topbar-greeting {
+    color: #8792A6;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    margin-bottom: 7px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+    letter-spacing: -1px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #E1E8FF;
+    color: #3157D5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.user-profile strong,
+.user-profile small {
+    display: block;
+}
+
+.user-profile strong {
+    font-size: 12px;
+}
+
+.user-profile small {
+    font-size: 11px;
+    color: #8993A5;
+    margin-top: 5px;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 32px 0;
+}
+
+.welcome-section h2 {
+    font-size: 21px;
+    letter-spacing: -.6px;
+}
+
+.welcome-section p {
+    font-size: 13px;
+    color: #8993A5;
+    margin-top: 8px;
+}
+
+.welcome-tag {
+    color: #3157D5;
+    background: #E9EEFF;
+    padding: 9px 13px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+/* SUMMARY CARDS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #E9EDF5;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(30, 50, 90, .035);
+    transition: .2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(30, 50, 90, .08);
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #7E899C;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.stat-icon {
+    width: 37px;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E9EEFF;
+    color: #3157D5;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.income-icon {
+    background: #E2F7EF;
+    color: #159B72;
+}
+
+.expense-icon {
+    background: #FFF0F0;
+    color: #E34D59;
+}
+
+.stat-card h2 {
+    font-size: 25px;
+    letter-spacing: -1px;
+    margin: 23px 0 9px;
+    color: #172033;
+}
+
+.stat-card p {
+    color: #929CAF;
+    font-size: 11px;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #3157D5, #2443A8);
+    border: none;
+}
+
+.balance-card .stat-top,
+.balance-card h2,
+.balance-card p {
+    color: white;
+}
+
+.balance-card .stat-icon {
+    background: rgba(255,255,255,.17);
+    color: white;
+}
+
+/* TRANSACTIONS PANEL */
+
+.content-panel {
+    background: white;
+    border: 1px solid #E9EDF5;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 5px 18px rgba(30, 50, 90, .035);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.panel-heading h2 {
+    font-size: 17px;
+    letter-spacing: -.4px;
+}
+
+.panel-heading p {
+    color: #929CAF;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.panel-heading a {
+    text-decoration: none;
+    color: #3157D5;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.panel-heading a:hover {
+    color: #172440;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.transaction-table th {
+    background: #F7F8FC;
+    color: #8993A5;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    padding: 15px 13px;
+}
+
+.transaction-table td {
+    padding: 17px 13px;
+    border-bottom: 1px solid #EDF0F5;
+    font-size: 12px;
+    color: #69758A;
+}
+
+.transaction-table td strong {
+    color: #172033;
+    font-weight: 600;
+}
+
+.transaction-table tr:last-child td {
+    border-bottom: none;
+}
+
+.type-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.type-badge.income {
+    background: #E2F7EF;
+    color: #159B72;
+}
+
+.type-badge.expense {
+    background: #FFF0F0;
+    color: #E34D59;
+}
+
+.income-amount {
+    color: #159B72 !important;
+    font-weight: 700;
+}
+
+.expense-amount {
+    color: #E34D59 !important;
+    font-weight: 700;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 15px !important;
+    color: #929CAF !important;
+}
+
+/* FOOTER */
+
+.dashboard-footer {
+    text-align: center;
+    color: #A0A9B8;
+    font-size: 11px;
+    margin-top: 35px;
+    padding-bottom: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+    .main-content {
+        padding: 30px 25px;
+    }
+
+    .stats-grid {
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 850px) {
+    .sidebar {
+        width: 200px;
+        padding: 25px 12px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .sidebar-brand {
+        margin-bottom: 20px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .main-content {
+        padding: 22px 15px;
+    }
+
+    .welcome-section {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .topbar h1 {
+        font-size: 23px;
+    }
+
+    .user-profile strong {
+        font-size: 10px;
+    }
+
+    .content-panel {
+        padding: 17px;
+    }
+
+    .panel-heading {
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+/* =================================
+   FINTRACK EXPENSES PAGE
+================================= */
+
+.expense-summary {
+    background: #ffffff;
+    padding: 25px 30px;
+    border: 1px solid #E8ECF4;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(30, 50, 90, 0.04);
+}
+
+.expense-summary p {
+    color: #7C879B;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.expense-summary h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #3157D5;
+}
+
+.expense-form-panel {
+    margin-bottom: 25px;
+}
+
+.expense-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    padding-top: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #344054;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #E1E6F0;
+    border-radius: 9px;
+    background: #FAFBFE;
+    font-family: inherit;
+    font-size: 14px;
+    color: #172033;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #3157D5;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(49, 87, 213, 0.10);
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.expense-form .primary-btn {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+.success-message {
+    background: #E9F8F1;
+    color: #159B72;
+    border: 1px solid #C9EFDF;
+    padding: 13px 15px;
+    border-radius: 9px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 650px) {
+    .expense-form {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width,
+    .expense-form .primary-btn {
+        grid-column: auto;
+    }
+}
+/* =================================
+   FINTRACK INCOME PAGE
+================================= */
+
+.income-summary {
+    background: #ffffff;
+    padding: 25px 30px;
+    border: 1px solid #E8ECF4;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(30, 50, 90, 0.04);
+}
+
+.income-summary p {
+    color: #7C879B;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.income-summary h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #159B72;
+}
+
+.income-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    padding-top: 15px;
+}
+
+.income-form .primary-btn {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+@media (max-width: 650px) {
+    .income-form {
+        grid-template-columns: 1fr;
+    }
+
+    .income-form .primary-btn {
+        grid-column: auto;
+    }
+}
+/* =================================
+   FINTRACK REPORTS PAGE
+================================= */
+
+.report-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.report-card {
+    background: #ffffff;
+    border: 1px solid #E8ECF4;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(30, 50, 90, 0.04);
+}
+
+.report-card p {
+    color: #7C879B;
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+.report-card h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    word-break: break-word;
+}
+
+.report-card small {
+    color: #98A2B3;
+    font-size: 12px;
+}
+
+.report-panel {
+    margin-bottom: 25px;
+}
+
+.report-bar {
+    width: 130px;
+    max-width: 100%;
+    height: 8px;
+    background: #EDF0F7;
+    border-radius: 20px;
+    overflow: hidden;
+    display: inline-block;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.report-bar-fill {
+    height: 100%;
+    background: #3157D5;
+    border-radius: 20px;
+}
+
+@media (max-width: 850px) {
+    .report-stats {
+        grid-template-columns: 1fr;
+    }
+}
+/* =================================
+   FINTRACK BUDGET PAGE
+================================= */
+
+.budget-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    padding-top: 15px;
+}
+
+.budget-form .primary-btn {
+    grid-column: 1 / -1;
+    margin-top: 0;
+}
+
+.budget-list-panel {
+    margin-top: 25px;
+}
+
+.budget-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.budget-item {
+    padding: 23px;
+    border: 1px solid #E8ECF4;
+    border-radius: 12px;
+    background: #FAFBFE;
+}
+
+.budget-item-top,
+.budget-numbers,
+.budget-item-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.budget-item-top h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.budget-item-top p,
+.budget-numbers span,
+.budget-item-bottom span {
+    font-size: 12px;
+    color: #7C879B;
+}
+
+.budget-status {
+    font-size: 11px;
+    font-weight: 700;
+    color: #159B72;
+    background: #E9F8F1;
+    padding: 7px 10px;
+    border-radius: 20px;
+}
+
+.budget-status.near-budget {
+    color: #B7791F;
+    background: #FFF6E5;
+}
+
+.budget-status.over-budget {
+    color: #D64545;
+    background: #FFF0F0;
+}
+
+.budget-numbers {
+    justify-content: flex-start;
+    margin: 22px 0 12px;
+}
+
+.budget-numbers strong {
+    font-size: 15px;
+}
+
+.budget-progress {
+    width: 100%;
+    height: 10px;
+    background: #E9EDF5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.budget-progress-fill {
+    height: 100%;
+    background: #3157D5;
+    border-radius: 20px;
+}
+
+.budget-progress-fill.near-budget {
+    background: #E5A32B;
+}
+
+.budget-progress-fill.over-budget {
+    background: #E34D59;
+}
+
+.budget-item-bottom {
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.budget-item-bottom strong {
+    color: #3157D5;
+}
+
+@media (max-width: 650px) {
+    .budget-form {
+        grid-template-columns: 1fr;
+    }
+
+    .budget-form .primary-btn {
+        grid-column: auto;
+    }
+
+    .budget-item-top,
+    .budget-item-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+/* MONTHLY SPENDING ANALYTICS */
+
+.spending-chart {
+    margin-top: 25px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e8ecf4;
+    border-radius: 16px;
+}
+
+.spending-chart .panel-heading {
+    margin-bottom: 30px;
+}
+
+.chart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.chart-item {
+    width: 100%;
+}
+
+.chart-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    color: #26334d;
+    font-size: 14px;
+}
+
+.chart-label span {
+    color: #64748b;
+    font-weight: 600;
+}
+
+.chart-track {
+    width: 100%;
+    height: 13px;
+    background: #edf1f8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.chart-fill {
+    height: 100%;
+    min-width: 3px;
+    background: linear-gradient(90deg, #3157D5, #6685F0);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+@media (max-width: 600px) {
+    .spending-chart {
+        padding: 18px;
+    }
+
+    .chart-label {
+        font-size: 12px;
+    }
+}
+/* =================================
+   FINTRACK PREMIUM NAVY DARK MODE
+================================= */
+
+body.dark-mode {
+    background: #0B1220;
+    color: #E5EAF5;
+}
+
+.dark-mode .dashboard-body {
+    background: #0B1220;
+    color: #E5EAF5;
+}
+
+.dark-mode .sidebar {
+    background: #101B30;
+    border-right: 1px solid #263650;
+}
+
+.dark-mode .main-content {
+    background: #0B1220;
+}
+
+.dark-mode .topbar,
+.dark-mode .content-panel,
+.dark-mode .report-panel,
+.dark-mode .expense-form-panel,
+.dark-mode .income-form,
+.dark-mode .expense-summary,
+.dark-mode .income-summary,
+.dark-mode .report-card,
+.dark-mode .budget-list-panel {
+    background: #152238;
+    border: 1px solid #263650;
+    color: #E5EAF5;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode strong,
+.dark-mode .panel-heading {
+    color: #F1F5F9;
+}
+
+.dark-mode p,
+.dark-mode label,
+.dark-mode .nav-label {
+    color: #A5B4CC;
+}
+
+.dark-mode .nav-link {
+    color: #B9C5D8;
+}
+
+.dark-mode .nav-link:hover,
+.dark-mode .nav-link.active {
+    background: #243B61;
+    color: #FFFFFF;
+}
+
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+    background: #0E192B;
+    color: #F1F5F9;
+    border: 1px solid #344663;
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: #8493AA;
+}
+
+.dark-mode table th {
+    background: #1D2D47;
+    color: #C8D5EA;
+}
+
+.dark-mode table td {
+    color: #DCE5F3;
+    border-color: #293A54;
+}
+
+.dark-mode .chart-track,
+.dark-mode .budget-progress {
+    background: #293A54;
+}
+
+.dark-mode .empty-state {
+    color: #A5B4CC;
+}
+
+.dark-mode .edit-link {
+    background: #243B61;
+    color: #AFC5FF;
+}
+
+.dark-mode .delete-link {
+    background: #47252F;
+    color: #FF9DAA;
+}
+/* DARK MODE TEXT VISIBILITY FIX */
+
+body.dark-mode,
+body.dark-mode .main-content,
+body.dark-mode .dashboard-layout {
+    color: #EAF0FA;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode span,
+body.dark-mode td,
+body.dark-mode th,
+body.dark-mode li {
+    color: #EAF0FA;
+}
+
+body.dark-mode .muted,
+body.dark-mode .subtitle,
+body.dark-mode .description,
+body.dark-mode .panel-heading p {
+    color: #AAB9D0;
+}
+
+body.dark-mode a:not(.edit-link):not(.delete-link) {
+    color: #AFC5FF;
+}
+
+body.dark-mode button {
+    color: #FFFFFF;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    color: #FFFFFF;
+}
+
+body.dark-mode .income-amount {
+    color: #34D399;
+}
+
+body.dark-mode .expense-amount {
+    color: #F87171;
+}
+/* FINTRACK DARK MODE - FINAL TEXT FIX */
+
+body.dark-mode * {
+    color: #E8EEF9;
+}
+
+/* Secondary text */
+body.dark-mode small,
+body.dark-mode .nav-label,
+body.dark-mode .panel-heading p,
+body.dark-mode .empty-state {
+    color: #A8B7CE;
+}
+
+/* Income and expenses */
+body.dark-mode .income-amount {
+    color: #34D399;
+}
+
+body.dark-mode .expense-amount {
+    color: #F87171;
+}
+
+/* Buttons and links */
+body.dark-mode button {
+    color: #FFFFFF;
+}
+
+body.dark-mode .edit-link {
+    color: #AFC5FF;
+}
+
+body.dark-mode .delete-link {
+    color: #FF9DAA;
+}
+
+/* Form placeholders */
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #94A3B8;
+}
+/* FINTRACK - FORCE DARK MODE TEXT VISIBILITY */
+
+body.dark-mode,
+body.dark-mode * {
+    color: #F1F5F9 !important;
+}
+
+body.dark-mode .income-amount {
+    color: #34D399 !important;
+}
+
+body.dark-mode .expense-amount {
+    color: #F87171 !important;
+}
+
+body.dark-mode .edit-link {
+    color: #AFC5FF !important;
+}
+
+body.dark-mode .delete-link {
+    color: #FF9DAA !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #94A3B8 !important;
+}
+/* FINTRACK DARK MODE - STAT CARDS AND CATEGORIES */
+
+/* Dashboard statistic numbers */
+body.dark-mode .stat-card h2,
+body.dark-mode .stat-card h3,
+body.dark-mode .stat-card .stat-value,
+body.dark-mode .stat-card strong,
+body.dark-mode .balance-card h2,
+body.dark-mode .balance-card h3 {
+    color: #FFFFFF !important;
+}
+
+/* Statistic labels */
+body.dark-mode .stat-card p,
+body.dark-mode .stat-card span,
+body.dark-mode .balance-card p {
+    color: #B8C7DC !important;
+}
+
+/* Transaction type and category badges */
+body.dark-mode .type-badge {
+    color: #C7D7FF !important;
+    background: #263B60 !important;
+}
+
+/* Income and expense category labels */
+body.dark-mode .category,
+body.dark-mode .category-badge {
+    color: #DCE7FA !important;
+    background: #263B60 !important;
+}
+
+/* Make table headings and data readable */
+body.dark-mode .transaction-table th,
+body.dark-mode .transaction-table td {
+    color: #EAF0FA !important;
+}
+body.dark-mode .stat-card .stat-value,
+body.dark-mode .stat-card h2,
+body.dark-mode .stat-card h3 {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+/* FINTRACK ABOUT PAGE */
+
+.about-container {
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.about-hero {
+    background: linear-gradient(135deg, #172B55, #3157D5);
+    color: #FFFFFF;
+    padding: 45px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 {
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.about-hero p {
+    color: #E0E9FF;
+    font-size: 16px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.about-card {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #E5EAF2;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+}
+
+.about-card h2 {
+    color: #243B75;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.about-card p,
+.about-card li {
+    color: #64748B;
+    line-height: 1.8;
+}
+
+.about-card ul {
+    padding-left: 20px;
+}
+
+.about-mission {
+    background: #EEF3FF;
+    padding: 28px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.about-mission h2 {
+    color: #2444B5;
+}
+
+@media (max-width: 650px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero {
+        padding: 28px;
+    }
+}
+/* FINTRACK PREMIUM ABOUT DESIGN */
+
+body.dashboard-body:has(.about-container) {
+    background: #0B1220;
+    color: #E5EAF5;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.about-hero {
+    background: linear-gradient(120deg, #14294D, #244CB0, #3157D5);
+    padding: 55px 45px;
+    border: 1px solid #3B5FAD;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.25);
+}
+
+.about-hero h1 {
+    font-size: 38px;
+    color: #FFFFFF;
+}
+
+.about-hero p {
+    color: #D5E2FF;
+}
+
+.about-grid {
+    margin-top: 25px;
+    gap: 22px;
+}
+
+.about-card {
+    background: #152238;
+    border: 1px solid #293D5C;
+    border-radius: 18px;
+    padding: 30px;
+    transition: transform .25s, border-color .25s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    border-color: #5279D8;
+}
+
+.about-card h2 {
+    color: #8EAEFF;
+    font-size: 21px;
+}
+
+.about-card p,
+.about-card li {
+    color: #C1CEE2;
+}
+
+.about-mission {
+    margin-top: 25px;
+    background: linear-gradient(120deg, #172B50, #1D3970);
+    border: 1px solid #34558F;
+    border-radius: 18px;
+    padding: 35px;
+}
+
+.about-mission h2 {
+    color: #FFFFFF;
+}
+
+.about-mission p {
+    color: #D5E2FF;
+}
+
+.about-container a {
+    color: #8EAEFF;
+    text-decoration: none;
+}
+
+.about-container a:hover {
+    color: #FFFFFF;
+}
+/* FINTRACK ABOUT PAGE - FINAL POLISH */
+
+.about-page .about-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 55px 30px;
+}
+
+.about-page .about-hero {
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #101F3B, #244CB0, #3157D5);
+    border-radius: 24px;
+    padding: 50px;
+    box-shadow: 0 18px 45px rgba(0,0,0,.25);
+}
+
+.about-page .about-hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.about-page .about-hero p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.about-page .about-grid {
+    margin-top: 30px;
+    gap: 24px;
+}
+
+.about-page .about-card {
+    background: linear-gradient(145deg, #172943, #111E32);
+    border: 1px solid #2B4265;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+    transition: .25s ease;
+}
+
+.about-page .about-card:hover {
+    transform: translateY(-6px);
+    border-color: #648BFF;
+    box-shadow: 0 15px 35px rgba(35,80,180,.2);
+}
+
+.about-page .about-card h2 {
+    font-size: 21px;
+    color: #91B1FF;
+    margin-bottom: 16px;
+}
+
+.about-page .about-card p,
+.about-page .about-card li {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #C6D3E8;
+}
+
+.about-page .about-mission {
+    margin-top: 28px;
+    padding: 42px;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #1C3970, #14294D);
+    border: 1px solid #3D5D99;
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.about-page .about-mission h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #FFFFFF;
+}
+
+.about-page .about-mission p {
+    color: #D5E2FF;
+    line-height: 1.8;
+}
+
+.about-page .about-container > p {
+    margin-top: 30px !important;
+}
+
+.about-page .about-container > p a {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 10px;
+    background: #244CB0;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.about-page .about-container > p a:hover {
+    background: #3157D5;
+}
+
+@media(max-width: 650px) {
+    .about-page .about-container {
+        padding: 25px 16px;
+    }
+
+    .about-page .about-hero {
+        padding: 30px;
+    }
+
+    .about-page .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-page .about-card {
+        padding: 23px;
+    }
+}
+/* FINTRACK DASHBOARD WELCOME BANNER */
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    min-height: 230px;
+    padding: 30px 35px;
+    margin-bottom: 28px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #14294D, #244CB0);
+    border: 1px solid #34558F;
+}
+
+.welcome-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.welcome-content h2 {
+    color: #FFFFFF;
+    font-size: 30px;
+    margin: 18px 0 10px;
+}
+
+.welcome-content p {
+    color: #D5E2FF;
+}
+
+.welcome-content .welcome-subtitle {
+    margin-top: 14px;
+    font-size: 14px;
+    color: #AFC5F5;
+}
+
+.welcome-section .welcome-tag {
+    color: #BFD2FF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.welcome-image {
+    width: 280px;
+    max-width: 40%;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 14px;
+}
+
+@media (max-width: 650px) {
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .welcome-image {
+        width: 100%;
+        max-width: 100%;
+        height: 180px;
+    }
+}
